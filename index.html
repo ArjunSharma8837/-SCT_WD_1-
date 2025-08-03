@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LANDING PAGE</title>
+  <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="logo">MySite</div>
+    <ul class="nav-menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <button class="nav-button">Sign Up</button>
+  </nav>
+
+  <div class="spacer"></div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div>
+      <h1>Welcome to MySite</h1>
+      <p>Delivering exceptional web experiences with simplicity and elegance.</p>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="content">
+    <h2>Our Mission</h2>
+    <p>
+      We aim to provide creative digital solutions for businesses and individuals. Whether you need a personal portfolio, a business landing page, or a dynamic web application, we bring ideas to life with clean design and strong functionality.
+    </p>
+    <p>
+      Our team is passionate about helping you stand out online. From design to deployment, we deliver quality you can trust.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 MySite. All rights reserved. | <a href="#">Privacy Policy</a></p>
+  </footer>
+
+  <!-- JavaScript for scroll effect -->
+  <script>
+    window.addEventListener("scroll", function () {
+      const navbar = document.getElementById("navbar");
+      navbar.classList.toggle("scrolled", window.scrollY > 50);
+    });
+  </script>
+
+</body>
+</html>
